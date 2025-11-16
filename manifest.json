@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-pub-plugin",
+  "name": "Web Publish",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Publish your markdown files to the web with a single click",
+  "author": "Ivan Shishkin",
+  "authorUrl": "https://github.com/IvanShishkin",
+  "isDesktopOnly": true
+}

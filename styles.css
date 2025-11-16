@@ -1,0 +1,299 @@
+/* Publish Dialog */
+.publish-dialog {
+  min-width: 450px;
+}
+
+.publish-dialog .filename {
+  font-family: var(--font-monospace);
+  background: var(--background-secondary);
+  padding: 8px 12px;
+  border-radius: 5px;
+  margin: 10px 0;
+}
+
+.publish-dialog .status-published,
+.publish-dialog .status-not-published {
+  margin: 15px 0;
+}
+
+.publish-dialog .status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.9em;
+  font-weight: 500;
+}
+
+.publish-dialog .status-published .status-badge {
+  background: var(--background-modifier-success);
+  color: var(--text-on-accent);
+}
+
+.publish-dialog .status-not-published .status-badge {
+  background: var(--background-modifier-border);
+  color: var(--text-muted);
+}
+
+.publish-dialog .url-container {
+  margin: 15px 0;
+}
+
+.publish-dialog .url-container label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.publish-dialog .url-display {
+  background: var(--background-secondary);
+  padding: 12px;
+  border-radius: 5px;
+  font-family: var(--font-monospace);
+  word-break: break-all;
+  font-size: 0.95em;
+  margin-bottom: 10px;
+}
+
+.publish-dialog .url-display code {
+  background: none;
+  padding: 0;
+}
+
+.publish-dialog .url-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.publish-dialog .url-actions button {
+  padding: 6px 12px;
+}
+
+.publish-dialog .copy-btn.copied {
+  color: var(--text-success);
+}
+
+.publish-dialog .publication-info {
+  background: var(--background-secondary);
+  padding: 10px;
+  border-radius: 5px;
+  margin: 15px 0;
+  font-size: 0.9em;
+  color: var(--text-muted);
+}
+
+.publish-dialog .publication-info div {
+  margin: 4px 0;
+}
+
+.publish-dialog .publication-info .password-status {
+  color: var(--text-accent);
+  font-weight: 500;
+}
+
+.publish-dialog .description {
+  color: var(--text-muted);
+  margin: 10px 0;
+}
+
+.publish-dialog h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 1.1em;
+}
+
+.publish-dialog .setting-item {
+  border-top: none;
+  padding-top: 10px;
+}
+
+.publish-dialog .modal-button-container {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+/* Result Modal */
+.result-modal h2 {
+  margin-bottom: 15px;
+}
+
+.result-modal .url-display {
+  background: var(--background-secondary);
+  padding: 12px;
+  border-radius: 5px;
+  margin: 15px 0;
+  font-family: var(--font-monospace);
+  word-break: break-all;
+  font-size: 0.95em;
+}
+
+.result-modal .url-display code {
+  background: none;
+  padding: 0;
+}
+
+.result-modal .auto-copied-notice {
+  color: var(--text-success);
+  font-weight: 500;
+}
+
+.result-modal .password-reminder {
+  background: var(--background-modifier-warning);
+  padding: 10px;
+  border-radius: 5px;
+  margin: 10px 0;
+}
+
+.result-modal .modal-button-container {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.result-modal .copy-button {
+  transition: color 0.2s ease;
+}
+
+.result-modal .copy-button.copied {
+  color: var(--text-success);
+}
+
+/* History Modal */
+.history-modal {
+  width: 600px;
+  max-width: 90vw;
+}
+
+.history-modal .search-container {
+  margin-bottom: 15px;
+}
+
+.history-modal .search-input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+}
+
+.history-modal .history-actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.history-modal .history-list {
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 5px;
+}
+
+.history-modal .history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.history-modal .history-item:last-child {
+  border-bottom: none;
+}
+
+.history-modal .history-item:hover {
+  background: var(--background-secondary);
+}
+
+.history-modal .history-info {
+  flex: 1;
+  overflow: hidden;
+}
+
+.history-modal .history-info .title-row {
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.history-modal .history-info .password-icon {
+  margin-left: 5px;
+}
+
+.history-modal .history-info .path {
+  font-size: 0.85em;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.history-modal .history-info .date-info {
+  font-size: 0.8em;
+  color: var(--text-muted);
+}
+
+.history-modal .history-item .actions {
+  display: flex;
+  gap: 5px;
+  margin-left: 10px;
+}
+
+.history-modal .history-item .actions button {
+  padding: 4px 8px;
+  min-width: 32px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.history-modal .history-item .actions button:hover {
+  background: var(--background-modifier-hover);
+}
+
+.history-modal .history-item .actions .delete-button:hover {
+  background: var(--background-modifier-error);
+  color: var(--text-on-accent);
+}
+
+.history-modal .empty-message {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.history-modal .modal-button-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 15px;
+}
+
+/* Button styles */
+.mod-cta {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.mod-cta:hover {
+  background: var(--interactive-accent-hover);
+}
+
+.mod-warning {
+  background: var(--background-modifier-error);
+  color: var(--text-on-accent);
+}
+
+.mod-warning:hover {
+  opacity: 0.9;
+}
+
+button[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
